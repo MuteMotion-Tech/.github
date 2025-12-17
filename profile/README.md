@@ -1,4 +1,5 @@
-# MuteMotion Tech – Software Architecture for Motion Sickness Mitigation
+# MuteMotion Tech 
+Our focus? Motion Sickness Mitigation.
 
 ## 1. Mission and Context
 
@@ -19,5 +20,6 @@ Our software architecture follows an **Open Core** model, which is aligned with 
 This architectural separation is crucial for the project's longevity, allowing for expansion to new platforms (e.g., Windows, Android) without compromising the integrity and intellectual value of the central Core algorithm.
 
 ## 3. Contact and Licensing
+
 
 For all inquiries regarding the **licensing of the Core Engine**, technical partnerships, or any other Intellectual Property matters, please use the formal business development contact channels.
