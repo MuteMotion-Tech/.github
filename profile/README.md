@@ -1,25 +1,26 @@
-# MuteMotion Tech 
-Our focus? Motion Sickness Mitigation.
+# MuteMotion Tech | Vestibular Research Initiative
 
-## 1. Mission and Context
+**MuteMotion Tech** is an independent research entity dedicated to mitigating kinetosis (motion sickness) in high-performance handheld computing environments.
 
-MuteMotion Tech specializes in the development of software solutions designed to mitigate motion sickness in handheld gaming platforms. Our work is focused on providing a comfortable and accessible gaming experience, addressing an unexplored gap in the current market.
+## 🧠 System Architecture
 
-## 2. Architecture and Ownership Model
+Our research utilizes a strictly decoupled **Core/Shim** architecture to ensure algorithmic integrity and cross-platform portability.
 
-Our software architecture follows an **Open Core** model, which is aligned with best practices in Software Engineering (specifically NFR-6.4: Portability) and market sustainability.
+* **MuteMotion Core Engine:** A proprietary C++ library (`mutemotion-core.lib`) containing inertial transformation algorithms and sensory-synchronization logic. 
+    * *Status: Restricted / Proprietary Research.*
+* **SteamOS Integration Shim:** An open-source implementation designed to bridge the Core Engine with the Valve Steam Deck hardware via Gamescope and libinput.
+    * *Status: Open Source (MIT License).*
 
-### Core Component Separation:
+## 🚀 Projects & Validation
 
-* **Core Engine (`mutemotion-core`)**: This component contains the proprietary vestibular compensation algorithm. It houses the central, platform-agnostic logic.
-    * **Status of Ownership**: **Proprietary (Prior Art)**. The source code and header files are maintained in a private repository as a sealed Black Box.
+The current implementation phase focuses on **Project MuteMotion (SteamOS)**, serving as a technical proof-of-concept for real-time overlay injection in Linux-based handhelds.
 
-* **Shim (`mutemotion-steam-shim`)**: This component is the platform-specific integration code. It handles elements such as the `systemd` service, `libinput` reading, and Gamescope *overlay* rendering.
-    * **Status of Ownership**: **Open Source** (MIT License). It is actively maintained by the community to ensure platform compatibility.
+## 📬 Contact & Licensing
 
-This architectural separation is crucial for the project's longevity, allowing for expansion to new platforms (e.g., Windows, Android) without compromising the integrity and intellectual value of the central Core algorithm.
+For technical inquiries regarding the Core Engine API or licensing for Windows/Android-based implementations:
 
-## 3. Contact and Licensing
+- **Lead Researcher (Astro):** [astro@n0t.space](mailto:astro@n0t.space)
+- **Founding Architect (_AstroN0T):** [astro@n0t.space](mailto:astro@n0t.space)
 
-
-For all inquiries regarding the **licensing of the Core Engine**, technical partnerships, or any other Intellectual Property matters, please use the formal business development contact channels.
+---
+© 2024-2025 MuteMotion Tech. All rights reserved..
