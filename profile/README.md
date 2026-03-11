@@ -11,4 +11,5 @@ Independent research initiative focused on vestibular-visual synchronization in 
 * **General / Partnerships:** [astro@n0t.space](mailto:astro@n0t.space)
 
 ---
-© 2024-2025 MuteMotion Tech. All rights reserved.
+© 2024-2026 MuteMotion Tech. All rights reserved.
+
