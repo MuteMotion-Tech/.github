@@ -3,7 +3,8 @@
 Independent research initiative focused on vestibular-visual synchronization in high-performance handheld computing.
 
 ### Repositories
-* **MuteMotion-SteamOS-Shim:** Open-source implementation for academic validation (MIT License).
+* **MuteMotion-SteamDeck-Shim:** Open-source implementation for academic validation (MIT License).
+* **MuteMotion-SteamVR-Shim:** Implementation for academic validation (No License).
 * **MuteMotion-Core-Documentation:** [RESTRICTED ACCESS] Proprietary Core Engine API specifications.
 
 ### Contact
